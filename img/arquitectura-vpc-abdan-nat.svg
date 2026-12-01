@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1400" viewBox="0 0 1800 1400">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ED7100"/></marker>
+<marker id="arrs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#ED7100"/></marker>
+<marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8C4FFF"/></marker>
+<marker id="arrps" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#8C4FFF"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7AA116"/></marker>
+<marker id="arrgs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#7AA116"/></marker>
+</defs>
+<rect width="1800" height="1400" fill="#fff"/>
+<text x="900.0" y="38" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" fill="#232F3E" font-weight="bold" text-anchor="middle" >Arquitectura desplegada por vpc-abdan.yaml</text>
+<text x="900.0" y="64" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#879196" font-weight="normal" text-anchor="middle" >Comparativa del parámetro CrearNatGateway (condición ConNatGateway)</text>
+<rect x="30" y="85" width="860" height="40" rx="6" fill="#7AA116"/>
+<text x="460" y="111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle" >A · CrearNatGateway=true (valor por defecto)</text>
+<g>
+<rect x="339.0" y="147.0" width="42" height="42" rx="4" fill="#232F3E"/>
+<circle cx="360" cy="168" r="13" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="360" cy="168" rx="6" ry="13" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M347 168 H373" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="390" y="173" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >Internet</text>
+<rect x="40" y="210" width="840" height="680" fill="none" stroke="#232F3E" stroke-width="1.6" />
+<rect x="40" y="210" width="24" height="24" fill="#232F3E"/>
+<path d="M46 226 a4 4 0 0 1 1-8 a5 5 0 0 1 9-1 a4 4 0 0 1 3 9 z" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="70" y="227" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >AWS Cloud</text>
+<rect x="58" y="244" width="804" height="630" fill="none" stroke="#00A4A6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="58" y="244" width="24" height="24" fill="#00A4A6"/>
+<path d="M65 263 V249 H76 l-3 3.5 l3 3.5 H65" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="88" y="261" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#00A4A6" font-weight="bold" text-anchor="start" >Región us-east-1</text>
+<rect x="76" y="290" width="650" height="560" fill="none" stroke="#8C4FFF" stroke-width="1.6" />
+<rect x="76" y="290" width="24" height="24" fill="#8C4FFF"/>
+<rect x="82" y="296" width="12" height="12" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="88" cy="302" r="2" fill="#fff"/>
+<text x="106" y="307" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#8C4FFF" font-weight="bold" text-anchor="start" >VPC vpc-abdan · 10.0.0.0/16</text>
+<rect x="96" y="328" width="260" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="226.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 1 · !Select [0, !GetAZs]</text>
+<rect x="370" y="328" width="168" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="454.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 2 · !Select [1]</text>
+<rect x="552" y="328" width="156" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="630.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 3 · !Select [2]</text>
+<rect x="108" y="358" width="236" height="168" fill="#F2F6E8" stroke="#7AA116" stroke-width="1.6" />
+<rect x="108" y="358" width="24" height="24" fill="#7AA116"/>
+<rect x="114" y="369" width="12" height="8" fill="#fff"/><path d="M117 369 V366 a3 3 0 0 1 6 0" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="138" y="375" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#7AA116" font-weight="bold" text-anchor="start" >PublicSubnet</text>
+<text x="116" y="398" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.1.0/24</text>
+<rect x="108" y="572" width="236" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="108" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="114" y="583" width="12" height="8" fill="#fff"/><path d="M117 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="138" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet</text>
+<text x="116" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.2.0/24</text>
+<text x="116" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="380" y="572" width="148" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="380" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="386" y="583" width="12" height="8" fill="#fff"/><path d="M389 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="410" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet2</text>
+<text x="388" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.3.0/24</text>
+<text x="388" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="560" y="572" width="140" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="560" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="566" y="583" width="12" height="8" fill="#fff"/><path d="M569 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="590" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet3</text>
+<text x="568" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.4.0/24</text>
+<text x="568" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="100" y="562" width="612" height="160" rx="8" fill="none" stroke="#C925D1" stroke-width="2" stroke-dasharray="9 5"/>
+<g>
+<rect x="108.0" y="688.0" width="28" height="28" rx="4" fill="#C925D1"/>
+<ellipse cx="122" cy="694" rx="10" ry="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M112 694 V710 a10 4 0 0 0 20 0 V694" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="142" y="707" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#C925D1" font-weight="bold" text-anchor="start" >DB subnet group: abdan-grupo-subredes-rds</text>
+<g>
+<rect x="340.0" y="270.0" width="40" height="40" rx="4" fill="#8C4FFF"/>
+<path d="M348 300 V286 a12 12 0 0 1 24 0 V300 Z" fill="none" stroke="#fff" stroke-width="2"/><path d="M360 296 V282 M356 286 l4 -4 l4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="386" y="284" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-igw</text>
+<path d="M360 192 L360 268" stroke="#8C4FFF" stroke-width="2.2" fill="none"  marker-end="url(#arrp)" marker-start="url(#arrps)"/>
+<text x="223" y="240" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#232F3E" font-weight="normal" text-anchor="start" ></text>
+<g>
+<rect x="135.0" y="439.0" width="46" height="46" rx="4" fill="#8C4FFF"/>
+<circle cx="158" cy="462" r="13" fill="none" stroke="#fff" stroke-width="2"/><path d="M150 462 H165 M161 458 l4 4 l-4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<g>
+<rect x="267.0" y="443.0" width="38" height="38" rx="4" fill="#8C4FFF"/>
+<text x="286" y="467" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">EIP</text>
+</g>
+<path d="M181 462 H267" stroke="#8C4FFF" stroke-width="2" />
+<text x="158" y="502" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#232F3E" font-weight="bold" text-anchor="middle" >vpc-abdan-nat</text>
+<text x="286" y="502" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#232F3E" font-weight="bold" text-anchor="middle" >vpc-abdan-nat-eip</text>
+<rect x="116" y="408" width="170" height="20" rx="10" fill="#ED7100"/>
+<text x="201.0" y="422" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle" >Condition: ConNatGateway</text>
+<path d="M292 442 L354 312" stroke="#ED7100" stroke-width="2.2" fill="none"  marker-end="url(#arr)" />
+<path d="M630 572 V545 H158 M454 572 V545 M158 572 V545" stroke="#ED7100" stroke-width="2.2" stroke-dasharray="7 5" fill="none"/>
+<path d="M158 545 L158 514" stroke="#ED7100" stroke-width="2.2" fill="none"  marker-end="url(#arr)" />
+<text x="368" y="539" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" fill="#ED7100" font-weight="bold" text-anchor="start" >0.0.0.0/0 → NAT Gateway</text>
+<g>
+<rect x="611.0" y="795.0" width="38" height="38" rx="4" fill="#8C4FFF"/>
+<rect x="619" y="803" width="22" height="22" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M624 814 H636 M632 810 l4 4 l-4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="604" y="819" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="end" >S3 Gateway Endpoint</text>
+<g>
+<rect x="788.0" y="792.0" width="44" height="44" rx="4" fill="#7AA116"/>
+<ellipse cx="810" cy="805" rx="12" ry="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M798 805 L802 825 a8 3 0 0 0 16 0 L822 805" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="810" y="852" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="middle" >Amazon S3</text>
+<path d="M650 814 L786 814" stroke="#7AA116" stroke-width="2.2" fill="none"  marker-end="url(#arrg)" />
+<path d="M630 684 L630 793" stroke="#7AA116" stroke-width="2.2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrg)"/>
+<rect x="40" y="910" width="400" height="98" rx="6" fill="#fff" stroke="#7AA116" stroke-width="1.5"/>
+<g>
+<rect x="49.0" y="917.0" width="26" height="26" rx="4" fill="#8C4FFF"/>
+<rect x="50" y="920" width="24" height="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M50 927 H74 M50 934 H74 M59 920 V940" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="82" y="935" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-public-rt  (PublicSubnet)</text>
+<text x="54" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Destino</text>
+<text x="190" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Objetivo</text>
+<path d="M50 962 H430" stroke="#D5DBDB"/>
+<text x="54" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.0.0/16</text>
+<text x="190" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >local</text>
+<text x="54" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >0.0.0.0/0</text>
+<text x="190" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >igw-… (vpc-abdan-igw)</text>
+<rect x="455" y="910" width="435" height="124" rx="6" fill="#fff" stroke="#00A4A6" stroke-width="1.5"/>
+<g>
+<rect x="464.0" y="917.0" width="26" height="26" rx="4" fill="#8C4FFF"/>
+<rect x="465" y="920" width="24" height="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M465 927 H489 M465 934 H489 M474 920 V940" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="497" y="935" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-private-rt  (3 subredes privadas)</text>
+<text x="469" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Destino</text>
+<text x="605" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Objetivo</text>
+<path d="M465 962 H880" stroke="#D5DBDB"/>
+<text x="469" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.0.0/16</text>
+<text x="605" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >local</text>
+<text x="469" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >pl-… (S3)</text>
+<text x="605" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >vpce-… (endpoint S3)</text>
+<text x="469" y="1032" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#ED7100" font-weight="normal" text-anchor="start" >0.0.0.0/0</text>
+<text x="605" y="1032" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#ED7100" font-weight="normal" text-anchor="start" >nat-… (vpc-abdan-nat)</text>
+<text x="878" y="1032" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#ED7100" font-weight="bold" text-anchor="end" >condicional</text>
+<rect x="910" y="85" width="860" height="40" rx="6" fill="#D13212"/>
+<text x="1340" y="111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle" >B · --parameter-overrides CrearNatGateway=false</text>
+<g>
+<rect x="1219.0" y="147.0" width="42" height="42" rx="4" fill="#232F3E"/>
+<circle cx="1240" cy="168" r="13" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="1240" cy="168" rx="6" ry="13" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M1227 168 H1253" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="1270" y="173" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >Internet</text>
+<rect x="920" y="210" width="840" height="680" fill="none" stroke="#232F3E" stroke-width="1.6" />
+<rect x="920" y="210" width="24" height="24" fill="#232F3E"/>
+<path d="M926 226 a4 4 0 0 1 1-8 a5 5 0 0 1 9-1 a4 4 0 0 1 3 9 z" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="950" y="227" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >AWS Cloud</text>
+<rect x="938" y="244" width="804" height="630" fill="none" stroke="#00A4A6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="938" y="244" width="24" height="24" fill="#00A4A6"/>
+<path d="M945 263 V249 H956 l-3 3.5 l3 3.5 H945" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="968" y="261" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#00A4A6" font-weight="bold" text-anchor="start" >Región us-east-1</text>
+<rect x="956" y="290" width="650" height="560" fill="none" stroke="#8C4FFF" stroke-width="1.6" />
+<rect x="956" y="290" width="24" height="24" fill="#8C4FFF"/>
+<rect x="962" y="296" width="12" height="12" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="968" cy="302" r="2" fill="#fff"/>
+<text x="986" y="307" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#8C4FFF" font-weight="bold" text-anchor="start" >VPC vpc-abdan · 10.0.0.0/16</text>
+<rect x="976" y="328" width="260" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="1106.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 1 · !Select [0, !GetAZs]</text>
+<rect x="1250" y="328" width="168" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="1334.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 2 · !Select [1]</text>
+<rect x="1432" y="328" width="156" height="448" fill="none" stroke="#00A4A6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="1510.0" y="346" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="middle" >AZ 3 · !Select [2]</text>
+<rect x="988" y="358" width="236" height="168" fill="#F2F6E8" stroke="#7AA116" stroke-width="1.6" />
+<rect x="988" y="358" width="24" height="24" fill="#7AA116"/>
+<rect x="994" y="369" width="12" height="8" fill="#fff"/><path d="M997 369 V366 a3 3 0 0 1 6 0" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="1018" y="375" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#7AA116" font-weight="bold" text-anchor="start" >PublicSubnet</text>
+<text x="996" y="398" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.1.0/24</text>
+<rect x="988" y="572" width="236" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="988" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="994" y="583" width="12" height="8" fill="#fff"/><path d="M997 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="1018" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet</text>
+<text x="996" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.2.0/24</text>
+<text x="996" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="1260" y="572" width="148" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="1260" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="1266" y="583" width="12" height="8" fill="#fff"/><path d="M1269 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="1290" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet2</text>
+<text x="1268" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.3.0/24</text>
+<text x="1268" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="1440" y="572" width="140" height="112" fill="#E6F6F7" stroke="#00A4A6" stroke-width="1.6" />
+<rect x="1440" y="572" width="24" height="24" fill="#00A4A6"/>
+<rect x="1446" y="583" width="12" height="8" fill="#fff"/><path d="M1449 583 V580 a3 3 0 0 1 6 0 V583" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="1470" y="589" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#00A4A6" font-weight="bold" text-anchor="start" >PrivateSubnet3</text>
+<text x="1448" y="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.4.0/24</text>
+<text x="1448" y="636" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="normal" text-anchor="start" >→ vpc-abdan-private-rt</text>
+<rect x="980" y="562" width="612" height="160" rx="8" fill="none" stroke="#C925D1" stroke-width="2" stroke-dasharray="9 5"/>
+<g>
+<rect x="988.0" y="688.0" width="28" height="28" rx="4" fill="#C925D1"/>
+<ellipse cx="1002" cy="694" rx="10" ry="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M992 694 V710 a10 4 0 0 0 20 0 V694" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="1022" y="707" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#C925D1" font-weight="bold" text-anchor="start" >DB subnet group: abdan-grupo-subredes-rds</text>
+<g>
+<rect x="1220.0" y="270.0" width="40" height="40" rx="4" fill="#8C4FFF"/>
+<path d="M1228 300 V286 a12 12 0 0 1 24 0 V300 Z" fill="none" stroke="#fff" stroke-width="2"/><path d="M1240 296 V282 M1236 286 l4 -4 l4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="1266" y="284" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-igw</text>
+<path d="M1240 192 L1240 268" stroke="#8C4FFF" stroke-width="2.2" fill="none"  marker-end="url(#arrp)" marker-start="url(#arrps)"/>
+<text x="1103" y="240" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#232F3E" font-weight="normal" text-anchor="start" ></text>
+<g opacity="0.28">
+<rect x="1015.0" y="439.0" width="46" height="46" rx="4" fill="#8C4FFF"/>
+<circle cx="1038" cy="462" r="13" fill="none" stroke="#fff" stroke-width="2"/><path d="M1030 462 H1045 M1041 458 l4 4 l-4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<g opacity="0.28">
+<rect x="1147.0" y="443.0" width="38" height="38" rx="4" fill="#8C4FFF"/>
+<text x="1166" y="467" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">EIP</text>
+</g>
+<path d="M1061 462 H1147" stroke="#8C4FFF" stroke-width="2" opacity="0.3"/>
+<text x="1038" y="502" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="bold" text-anchor="middle" >vpc-abdan-nat</text>
+<text x="1166" y="502" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" fill="#879196" font-weight="bold" text-anchor="middle" >vpc-abdan-nat-eip</text>
+<circle cx="1064" cy="440" r="14" fill="#fff" stroke="#D13212" stroke-width="2.5"/>
+<path d="M1057.0 433.0 L1071.0 447.0 M1071.0 433.0 L1057.0 447.0" stroke="#D13212" stroke-width="3"/>
+<circle cx="1186" cy="442" r="11" fill="#fff" stroke="#D13212" stroke-width="2.5"/>
+<path d="M1180.5 436.5 L1191.5 447.5 M1191.5 436.5 L1180.5 447.5" stroke="#D13212" stroke-width="3"/>
+<rect x="994" y="408" width="196" height="20" rx="10" fill="#D13212"/>
+<text x="1092.0" y="422" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle" >Eliminados por CloudFormation</text>
+<path d="M1038 572 V545 H1510 V572 M1334 545 V572" stroke="#D13212" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<rect x="1238" y="534" width="186" height="20" rx="3" fill="#fff"/>
+<text x="1331" y="548" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#D13212" font-weight="bold" text-anchor="middle" >Sin salida a Internet</text>
+<g>
+<rect x="1491.0" y="795.0" width="38" height="38" rx="4" fill="#8C4FFF"/>
+<rect x="1499" y="803" width="22" height="22" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M1504 814 H1516 M1512 810 l4 4 l-4 4" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="1484" y="819" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="end" >S3 Gateway Endpoint</text>
+<g>
+<rect x="1668.0" y="792.0" width="44" height="44" rx="4" fill="#7AA116"/>
+<ellipse cx="1690" cy="805" rx="12" ry="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M1678 805 L1682 825 a8 3 0 0 0 16 0 L1702 805" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<text x="1690" y="852" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="bold" text-anchor="middle" >Amazon S3</text>
+<path d="M1530 814 L1666 814" stroke="#7AA116" stroke-width="2.2" fill="none"  marker-end="url(#arrg)" />
+<path d="M1510 684 L1510 793" stroke="#7AA116" stroke-width="2.2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrg)"/>
+<rect x="1544" y="784" width="128" height="20" rx="10" fill="#7AA116"/>
+<text x="1608.0" y="798" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle" >Sigue funcionando</text>
+<rect x="920" y="910" width="400" height="98" rx="6" fill="#fff" stroke="#7AA116" stroke-width="1.5"/>
+<g>
+<rect x="929.0" y="917.0" width="26" height="26" rx="4" fill="#8C4FFF"/>
+<rect x="930" y="920" width="24" height="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M930 927 H954 M930 934 H954 M939 920 V940" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="962" y="935" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-public-rt  (PublicSubnet)</text>
+<text x="934" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Destino</text>
+<text x="1070" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Objetivo</text>
+<path d="M930 962 H1310" stroke="#D5DBDB"/>
+<text x="934" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.0.0/16</text>
+<text x="1070" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >local</text>
+<text x="934" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >0.0.0.0/0</text>
+<text x="1070" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >igw-… (vpc-abdan-igw)</text>
+<rect x="1335" y="910" width="435" height="124" rx="6" fill="#fff" stroke="#00A4A6" stroke-width="1.5"/>
+<g>
+<rect x="1344.0" y="917.0" width="26" height="26" rx="4" fill="#8C4FFF"/>
+<rect x="1345" y="920" width="24" height="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M1345 927 H1369 M1345 934 H1369 M1354 920 V940" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="1377" y="935" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#232F3E" font-weight="bold" text-anchor="start" >vpc-abdan-private-rt  (3 subredes privadas)</text>
+<text x="1349" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Destino</text>
+<text x="1485" y="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#879196" font-weight="bold" text-anchor="start" >Objetivo</text>
+<path d="M1345 962 H1760" stroke="#D5DBDB"/>
+<text x="1349" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >10.0.0.0/16</text>
+<text x="1485" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >local</text>
+<text x="1349" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >pl-… (S3)</text>
+<text x="1485" y="1006" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >vpce-… (endpoint S3)</text>
+<text x="1349" y="1032" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#D13212" font-weight="normal" text-anchor="start" >0.0.0.0/0</text>
+<text x="1485" y="1032" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#D13212" font-weight="normal" text-anchor="start" >nat-… (vpc-abdan-nat)</text>
+<path d="M1347 1028 H1638.3" stroke="#D13212" stroke-width="2"/>
+<text x="1758" y="1032" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#D13212" font-weight="bold" text-anchor="end" >eliminada</text>
+<rect x="30" y="1080" width="1740" height="300" rx="8" fill="#FAFAFA" stroke="#D5DBDB"/>
+<text x="50" y="1112" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#232F3E" font-weight="bold" text-anchor="start" >¿Qué ocurre al desplegar o actualizar la pila con --parameter-overrides CrearNatGateway=false?</text>
+<rect x="50" y="1132" width="6" height="26" fill="#D13212"/>
+<text x="66" y="1151" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#D13212" font-weight="bold" text-anchor="start" >Recursos que se eliminan (o no se crean)</text>
+<circle cx="70" cy="1183" r="3" fill="#D13212"/>
+<text x="82" y="1188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >PrivateDefaultRoute: ruta 0.0.0.0/0 → NAT de la tabla privada.</text>
+<circle cx="70" cy="1213" r="3" fill="#D13212"/>
+<text x="82" y="1218" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >NatGateway (vpc-abdan-nat).</text>
+<circle cx="70" cy="1243" r="3" fill="#D13212"/>
+<text x="82" y="1248" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >NatEIP (vpc-abdan-nat-eip): la IP pública se libera.</text>
+<circle cx="70" cy="1273" r="3" fill="#D13212"/>
+<text x="82" y="1278" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Salidas NatGatewayId y ElasticIpAllocationId.</text>
+<circle cx="70" cy="1303" r="3" fill="#D13212"/>
+<text x="82" y="1308" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Desaparece el coste por hora del NAT y de la IPv4 pública.</text>
+<rect x="630" y="1132" width="6" height="26" fill="#7AA116"/>
+<text x="646" y="1151" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#7AA116" font-weight="bold" text-anchor="start" >Recursos que se mantienen (mismos IDs)</text>
+<circle cx="650" cy="1183" r="3" fill="#7AA116"/>
+<text x="662" y="1188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >VPC, 4 subredes, Internet Gateway y tabla de rutas pública.</text>
+<circle cx="650" cy="1213" r="3" fill="#7AA116"/>
+<text x="662" y="1218" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Tabla de rutas privada y sus 3 asociaciones.</text>
+<circle cx="650" cy="1243" r="3" fill="#7AA116"/>
+<text x="662" y="1248" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Endpoint de puerta de enlace de S3.</text>
+<circle cx="650" cy="1273" r="3" fill="#7AA116"/>
+<text x="662" y="1278" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Grupo de subredes RDS: las instancias RDS/EC2 ya</text>
+<text x="662" y="1308" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >desplegadas no se reemplazan.</text>
+<rect x="1210" y="1132" width="6" height="26" fill="#ED7100"/>
+<text x="1226" y="1151" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#ED7100" font-weight="bold" text-anchor="start" >Consecuencias para las subredes privadas</text>
+<circle cx="1230" cy="1183" r="3" fill="#ED7100"/>
+<text x="1242" y="1188" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Solo tráfico local (10.0.0.0/16) y S3 de us-east-1.</text>
+<circle cx="1230" cy="1213" r="3" fill="#ED7100"/>
+<text x="1242" y="1218" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Sin dnf/yum, pip, git… ni otras APIs de AWS</text>
+<text x="1242" y="1248" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >(DynamoDB, SSM, Secrets Manager…) desde EC2 privadas.</text>
+<circle cx="1230" cy="1273" r="3" fill="#ED7100"/>
+<text x="1242" y="1278" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >La subred pública sigue saliendo por el Internet Gateway.</text>
+<circle cx="1230" cy="1303" r="3" fill="#ED7100"/>
+<text x="1242" y="1308" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" fill="#232F3E" font-weight="normal" text-anchor="start" >Volver a true crea un NAT y una EIP nuevos (otra IP).</text>
+<text x="50" y="1358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#879196" font-weight="bold" text-anchor="start" >Leyenda:</text>
+<path d="M120 1354 H160" stroke="#ED7100" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="166" y="1358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >tráfico 0.0.0.0/0 vía NAT</text>
+<path d="M340 1354 H380" stroke="#7AA116" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="386" y="1358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >tráfico a S3 vía endpoint</text>
+<path d="M560 1354 H600" stroke="#C925D1" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="606" y="1358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >grupo de subredes RDS</text>
+<rect x="780" y="1342" width="170" height="20" rx="10" fill="#ED7100"/>
+<text x="865.0" y="1356" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle" >Condition: ConNatGateway</text>
+<text x="958" y="1358" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" fill="#232F3E" font-weight="normal" text-anchor="start" >recurso condicional</text>
+</svg>
