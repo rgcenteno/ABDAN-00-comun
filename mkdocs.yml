@@ -14,4 +14,5 @@ theme:
         icon: material/brightness-4
         name: Cambiar a modo light
 nav:
-    - Parámetros: "index.md"
+    - Inicio: "index.md"
+    - Plantilla CF: "comandos-cloudformation.md"
