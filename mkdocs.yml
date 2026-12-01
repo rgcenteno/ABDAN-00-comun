@@ -1,18 +1,54 @@
 site_name: "Parámetros creación bucket"
 theme:
   name: material
-  locale: "es"
-  palette: 
-    # Palette toggle for light mode
+  locale: es
+
+  features:
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+  palette:
     - scheme: default
       toggle:
-        icon: material/brightness-7 
+        icon: material/brightness-7
         name: Cambiar a modo oscuro
-    # Palette toggle for dark mode
+
     - scheme: slate
       toggle:
         icon: material/brightness-4
-        name: Cambiar a modo light
+        name: Cambiar a modo claro
+
+markdown_extensions:
+
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+
+  - pymdownx.superfences
+
+  # Inclusión de los scripts de docs/scripts en la práctica
+  - pymdownx.snippets:
+      check_paths: true
+
+  - pymdownx.inlinehilite
+
+  - pymdownx.tabbed:
+      alternate_style: true
+
+  # Fórmulas del cálculo del tiempo de transferencia (documento 1)
+  - pymdownx.arithmatex:
+      generic: true
+
+  - toc:
+      permalink: true
 nav:
     - Inicio: "index.md"
     - Plantilla CF: "comandos-cloudformation.md"

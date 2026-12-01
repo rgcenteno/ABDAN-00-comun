@@ -20,15 +20,14 @@ Recuerda cambiar:
 
 - `$stackname` por el stack creado o por el nombre que quieras dar a tu stack.
 
-!!! warning
+!!! warning "Sobre los costes"
+    Recuerda que el NAT Gateway tiene un coste incluso aunque el laboratorio esté parado. Si tu práctica no necesita el NAT Gateway, despliega o actualiza la práctica con el **comando 2c** para eliminarlo.
 
-    Recuerda que el NAT Gateway tiene un coste incluso aunque el laboratorio esté parado. Si tu práctica no necesita el NAT Gateway, despliega o actualiza la práctica con el comando 2c para eliminarlo.
-    
-    Si vas a estar tiempo sin trabajar con el entorno y tienes una práctica a medias, plantéate actualizar la pila con el comando 2c antes de apagar el entorno y cuando vuelvas a trabajar, ejecutas el comando cambiando el false por un true para que todo vuelva a funcionar como anteriormente.
+    Si vas a estar tiempo sin trabajar con el entorno y tienes una práctica a medias, plantéate actualizar la pila con el **comando 2c** antes de apagar el entorno y cuando vuelvas a trabajar, ejecutas el comando cambiando el `false` por `true` para que todo vuelva a funcionar como anteriormente.
 
 ## Operativa mediante línea de comandos
 
-Puedes utilizar CloudShell para ejecutar los comandos de despliegue. Antes de ejecutar un comando, recuerda subir el archivo yaml pulsando en el botón superior izquierdo "Acciones" > "Cargar Archivo".
+Puedes utilizar CloudShell para ejecutar los comandos de despliegue. Antes de ejecutar un comando, recuerda subir el archivo yaml pulsando en el botón superior izquierdo *"Acciones" > "Cargar Archivo"*.
 
 ### 1. Validar la plantilla
 
